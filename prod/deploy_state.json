@@ -1,12 +1,12 @@
 {
-  "status": "migrating",
+  "status": "live",
   "deploy_sha": "d408f6b0870ab72a5f9a557ce9a6354e823871b6",
   "deploy_ref": "refs/heads/main",
   "migration": "partner_id_backfill",
   "rule": "web",
   "started_at": "2026-12-05T10:53:05Z",
-  "finished_at": null,
-  "updated_at": "2026-12-05T10:53:05Z",
+  "finished_at": "2026-12-05T10:53:07Z",
+  "updated_at": "2026-12-05T10:53:07Z",
   "backfill_progress": {
     "total": 30,
     "internal": 30,

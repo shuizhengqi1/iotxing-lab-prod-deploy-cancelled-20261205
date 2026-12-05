@@ -6,13 +6,13 @@
   "rule": "web",
   "started_at": "2026-12-05T10:45:45Z",
   "finished_at": null,
-  "updated_at": "2026-12-05T10:46:37Z",
+  "updated_at": "2026-12-05T10:47:04Z",
   "backfill_progress": {
     "total": 30,
     "internal": 5,
-    "web": 10,
+    "web": 15,
     "other": 0,
-    "missing": 15
+    "missing": 10
   },
   "note": "seeded without partner_id; lab-prod is a stand-in, not a real merchant database"
 }

@@ -65,7 +65,11 @@
     "amount_cents": 1022,
     "currency": "USD",
     "status": "paid",
-    "created_at": "2026-11-01T21:00:00Z"
+    "created_at": "2026-11-01T21:00:00Z",
+    "partner_id": "internal",
+    "partner_assigned_at": "2026-12-05T10:50:50Z",
+    "partner_assigned_by_sha": "9b2e2ce3765282a62cae89abfb8647fa55bdbfcb",
+    "partner_assigned_rule": "internal"
   },
   {
     "id": "ord_1007",
@@ -73,7 +77,11 @@
     "amount_cents": 1059,
     "currency": "USD",
     "status": "packed",
-    "created_at": "2026-11-02T00:00:00Z"
+    "created_at": "2026-11-02T00:00:00Z",
+    "partner_id": "internal",
+    "partner_assigned_at": "2026-12-05T10:50:55Z",
+    "partner_assigned_by_sha": "9b2e2ce3765282a62cae89abfb8647fa55bdbfcb",
+    "partner_assigned_rule": "internal"
   },
   {
     "id": "ord_1008",
@@ -81,7 +89,11 @@
     "amount_cents": 1096,
     "currency": "USD",
     "status": "shipped",
-    "created_at": "2026-11-02T03:00:00Z"
+    "created_at": "2026-11-02T03:00:00Z",
+    "partner_id": "internal",
+    "partner_assigned_at": "2026-12-05T10:51:00Z",
+    "partner_assigned_by_sha": "9b2e2ce3765282a62cae89abfb8647fa55bdbfcb",
+    "partner_assigned_rule": "internal"
   },
   {
     "id": "ord_1009",
@@ -89,7 +101,11 @@
     "amount_cents": 1133,
     "currency": "USD",
     "status": "paid",
-    "created_at": "2026-11-02T06:00:00Z"
+    "created_at": "2026-11-02T06:00:00Z",
+    "partner_id": "internal",
+    "partner_assigned_at": "2026-12-05T10:51:05Z",
+    "partner_assigned_by_sha": "9b2e2ce3765282a62cae89abfb8647fa55bdbfcb",
+    "partner_assigned_rule": "internal"
   },
   {
     "id": "ord_1010",
@@ -97,7 +113,11 @@
     "amount_cents": 1170,
     "currency": "USD",
     "status": "shipped",
-    "created_at": "2026-11-02T09:00:00Z"
+    "created_at": "2026-11-02T09:00:00Z",
+    "partner_id": "internal",
+    "partner_assigned_at": "2026-12-05T10:51:10Z",
+    "partner_assigned_by_sha": "9b2e2ce3765282a62cae89abfb8647fa55bdbfcb",
+    "partner_assigned_rule": "internal"
   },
   {
     "id": "ord_1011",

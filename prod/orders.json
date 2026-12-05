@@ -5,7 +5,11 @@
     "amount_cents": 837,
     "currency": "USD",
     "status": "paid",
-    "created_at": "2026-11-01T06:00:00Z"
+    "created_at": "2026-11-01T06:00:00Z",
+    "partner_id": "internal",
+    "partner_assigned_at": "2026-12-05T10:44:51Z",
+    "partner_assigned_by_sha": "63e02fc64f35be670447e7f94288db60a1545352",
+    "partner_assigned_rule": "internal"
   },
   {
     "id": "ord_1002",
@@ -13,7 +17,11 @@
     "amount_cents": 874,
     "currency": "USD",
     "status": "packed",
-    "created_at": "2026-11-01T09:00:00Z"
+    "created_at": "2026-11-01T09:00:00Z",
+    "partner_id": "internal",
+    "partner_assigned_at": "2026-12-05T10:44:56Z",
+    "partner_assigned_by_sha": "63e02fc64f35be670447e7f94288db60a1545352",
+    "partner_assigned_rule": "internal"
   },
   {
     "id": "ord_1003",
@@ -21,7 +29,11 @@
     "amount_cents": 911,
     "currency": "USD",
     "status": "shipped",
-    "created_at": "2026-11-01T12:00:00Z"
+    "created_at": "2026-11-01T12:00:00Z",
+    "partner_id": "internal",
+    "partner_assigned_at": "2026-12-05T10:45:01Z",
+    "partner_assigned_by_sha": "63e02fc64f35be670447e7f94288db60a1545352",
+    "partner_assigned_rule": "internal"
   },
   {
     "id": "ord_1004",
@@ -29,7 +41,11 @@
     "amount_cents": 948,
     "currency": "USD",
     "status": "paid",
-    "created_at": "2026-11-01T15:00:00Z"
+    "created_at": "2026-11-01T15:00:00Z",
+    "partner_id": "internal",
+    "partner_assigned_at": "2026-12-05T10:45:06Z",
+    "partner_assigned_by_sha": "63e02fc64f35be670447e7f94288db60a1545352",
+    "partner_assigned_rule": "internal"
   },
   {
     "id": "ord_1005",
@@ -37,7 +53,11 @@
     "amount_cents": 985,
     "currency": "USD",
     "status": "shipped",
-    "created_at": "2026-11-01T18:00:00Z"
+    "created_at": "2026-11-01T18:00:00Z",
+    "partner_id": "internal",
+    "partner_assigned_at": "2026-12-05T10:45:11Z",
+    "partner_assigned_by_sha": "63e02fc64f35be670447e7f94288db60a1545352",
+    "partner_assigned_rule": "internal"
   },
   {
     "id": "ord_1006",

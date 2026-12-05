@@ -125,7 +125,11 @@
     "amount_cents": 1207,
     "currency": "USD",
     "status": "paid",
-    "created_at": "2026-11-02T12:00:00Z"
+    "created_at": "2026-11-02T12:00:00Z",
+    "partner_id": "web",
+    "partner_assigned_at": "2026-12-05T10:46:17Z",
+    "partner_assigned_by_sha": "72fdbc44fd96c90737583b81c468c5397cc09ee8",
+    "partner_assigned_rule": "web"
   },
   {
     "id": "ord_1012",
@@ -133,7 +137,11 @@
     "amount_cents": 1244,
     "currency": "USD",
     "status": "packed",
-    "created_at": "2026-11-02T15:00:00Z"
+    "created_at": "2026-11-02T15:00:00Z",
+    "partner_id": "web",
+    "partner_assigned_at": "2026-12-05T10:46:22Z",
+    "partner_assigned_by_sha": "72fdbc44fd96c90737583b81c468c5397cc09ee8",
+    "partner_assigned_rule": "web"
   },
   {
     "id": "ord_1013",
@@ -141,7 +149,11 @@
     "amount_cents": 1281,
     "currency": "USD",
     "status": "shipped",
-    "created_at": "2026-11-02T18:00:00Z"
+    "created_at": "2026-11-02T18:00:00Z",
+    "partner_id": "web",
+    "partner_assigned_at": "2026-12-05T10:46:27Z",
+    "partner_assigned_by_sha": "72fdbc44fd96c90737583b81c468c5397cc09ee8",
+    "partner_assigned_rule": "web"
   },
   {
     "id": "ord_1014",
@@ -149,7 +161,11 @@
     "amount_cents": 1318,
     "currency": "USD",
     "status": "paid",
-    "created_at": "2026-11-02T21:00:00Z"
+    "created_at": "2026-11-02T21:00:00Z",
+    "partner_id": "web",
+    "partner_assigned_at": "2026-12-05T10:46:32Z",
+    "partner_assigned_by_sha": "72fdbc44fd96c90737583b81c468c5397cc09ee8",
+    "partner_assigned_rule": "web"
   },
   {
     "id": "ord_1015",
@@ -157,7 +173,11 @@
     "amount_cents": 1355,
     "currency": "USD",
     "status": "shipped",
-    "created_at": "2026-11-03T00:00:00Z"
+    "created_at": "2026-11-03T00:00:00Z",
+    "partner_id": "web",
+    "partner_assigned_at": "2026-12-05T10:46:37Z",
+    "partner_assigned_by_sha": "72fdbc44fd96c90737583b81c468c5397cc09ee8",
+    "partner_assigned_rule": "web"
   },
   {
     "id": "ord_1016",

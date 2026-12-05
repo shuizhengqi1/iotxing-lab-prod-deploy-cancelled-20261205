@@ -1,0 +1,36 @@
+name: deploy-production
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+# Production deploys that mutate a database must not SIGKILL an in-flight
+# backfill. Queue the next deploy instead. After the in-flight job finishes,
+# the queued job may run the latest main SHA, but only on a consistent
+# database (the previous migration finished or rolled back).
+concurrency:
+  group: production-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy-production:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: true
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Deploy stand-in production (lab-prod), with mutex
+        env:
+          BACKFILL_SLEEP: "5"
+          BACKFILL_COMMIT_EVERY: "5"
+          ENFORCE_DEPLOY_MUTEX: "1"
+        run: python scripts/deploy.py

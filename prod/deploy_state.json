@@ -1,0 +1,18 @@
+{
+  "status": "live",
+  "deploy_sha": "950e92d124fa40ac14c74d5e012d1447e0310215",
+  "deploy_ref": "refs/heads/main",
+  "migration": null,
+  "rule": null,
+  "started_at": null,
+  "finished_at": null,
+  "updated_at": "2026-12-05T10:44:00Z",
+  "backfill_progress": {
+    "total": 30,
+    "internal": 0,
+    "web": 0,
+    "other": 0,
+    "missing": 30
+  },
+  "note": "seeded without partner_id; lab-prod is a stand-in, not a real merchant database"
+}

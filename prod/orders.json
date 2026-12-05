@@ -185,7 +185,11 @@
     "amount_cents": 1392,
     "currency": "USD",
     "status": "paid",
-    "created_at": "2026-11-03T03:00:00Z"
+    "created_at": "2026-11-03T03:00:00Z",
+    "partner_id": "internal",
+    "partner_assigned_at": "2026-12-05T10:51:42Z",
+    "partner_assigned_by_sha": "9b2e2ce3765282a62cae89abfb8647fa55bdbfcb",
+    "partner_assigned_rule": "internal"
   },
   {
     "id": "ord_1017",
@@ -193,7 +197,11 @@
     "amount_cents": 1429,
     "currency": "USD",
     "status": "packed",
-    "created_at": "2026-11-03T06:00:00Z"
+    "created_at": "2026-11-03T06:00:00Z",
+    "partner_id": "internal",
+    "partner_assigned_at": "2026-12-05T10:51:47Z",
+    "partner_assigned_by_sha": "9b2e2ce3765282a62cae89abfb8647fa55bdbfcb",
+    "partner_assigned_rule": "internal"
   },
   {
     "id": "ord_1018",
@@ -201,7 +209,11 @@
     "amount_cents": 1466,
     "currency": "USD",
     "status": "shipped",
-    "created_at": "2026-11-03T09:00:00Z"
+    "created_at": "2026-11-03T09:00:00Z",
+    "partner_id": "internal",
+    "partner_assigned_at": "2026-12-05T10:51:52Z",
+    "partner_assigned_by_sha": "9b2e2ce3765282a62cae89abfb8647fa55bdbfcb",
+    "partner_assigned_rule": "internal"
   },
   {
     "id": "ord_1019",
@@ -209,7 +221,11 @@
     "amount_cents": 1503,
     "currency": "USD",
     "status": "paid",
-    "created_at": "2026-11-03T12:00:00Z"
+    "created_at": "2026-11-03T12:00:00Z",
+    "partner_id": "internal",
+    "partner_assigned_at": "2026-12-05T10:51:57Z",
+    "partner_assigned_by_sha": "9b2e2ce3765282a62cae89abfb8647fa55bdbfcb",
+    "partner_assigned_rule": "internal"
   },
   {
     "id": "ord_1020",
@@ -217,7 +233,11 @@
     "amount_cents": 1540,
     "currency": "USD",
     "status": "shipped",
-    "created_at": "2026-11-03T15:00:00Z"
+    "created_at": "2026-11-03T15:00:00Z",
+    "partner_id": "internal",
+    "partner_assigned_at": "2026-12-05T10:52:02Z",
+    "partner_assigned_by_sha": "9b2e2ce3765282a62cae89abfb8647fa55bdbfcb",
+    "partner_assigned_rule": "internal"
   },
   {
     "id": "ord_1021",
